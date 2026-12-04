@@ -1,0 +1,156 @@
+@import "../../../App.css";
+
+.wrapper {
+  background-color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contentWrapper {
+  margin-top: var(--headerHeight);
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: start;
+}
+
+.bigTitle {
+  position: relative;
+  padding-bottom: var(--intervalHeigt);
+  align-self: flex-start;
+  text-align: start;
+}
+
+.bigTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--primary);
+}
+
+.selectsBlock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 120px;
+  width: 85%;
+  border: 1px solid var(--primary);
+}
+
+.selects {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+  width: 85%;
+}
+
+.selectWrap {
+  margin-bottom: 10px;
+}
+
+.tableWrap {
+  width: 85%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: var(--intervalHeigt);
+}
+
+.table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 1000px;
+  border: 1px solid var(--border);
+}
+
+.th {
+  background-color: var(--text);
+  color: var(--primary);
+  border: 1px solid var(--border);
+  font-weight: var(--titleWeight);
+  height: var(--btnHeight);
+}
+
+.thead .thMediaplan:nth-child(1) {
+  width: 20%;
+}
+
+.td {
+  background-color: var(--text);
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+.tbody .tdResult:nth-child(1) {
+  width: 20%;
+}
+.class {
+  background-color: white;
+  min-height: var(--btnHeight);
+  border: 1px solid var(--border);
+  margin-bottom: 5px;
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--btnHeight);
+  overflow: hidden;
+  background-image: repeating-linear-gradient(45deg, #dad9d8 0px, var(--text) 6px, var(--text) 6px, var(--text) 12px);
+}
+.slot::after {
+  content: "Занят";
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  background: rgba(255, 255, 255, 0.75);
+  padding: 2px 8px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.imgWrap {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.imgWrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(92, 79, 77, 0.4);
+  pointer-events: none;
+  border-radius: 50%;
+}
+.teacher {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 800px) {
+  .selectWrap {
+    width: 100%;
+  }
+}

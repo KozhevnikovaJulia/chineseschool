@@ -1,38 +1,28 @@
+:root {
+  --primary: #5c4f4d;
+  --secondery: #e5d9c8;
+  --text: #faf8f5;
+  --border: #5c4f4d;
+
+  --moloko: #faf8f5;
+  --pesok: #e5d9c8;
+  --shalfei: #8a9a86;
+
+  --standartSize: 14px;
+  --largeSize: 18px;
+  --titleSize: 25px;
+
+  --standartWeighn: 400;
+  --largeWeight: 500;
+  --titleWeight: 700;
+
+  --headerHeight: 100px;
+  --intervalHeigt: 20px;
+  --footerHeight: 500px;
+  --btnHeight: 50px;
+}
+
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  color: var(--primary);
 }

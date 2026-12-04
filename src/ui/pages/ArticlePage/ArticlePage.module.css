@@ -1,0 +1,63 @@
+@import "../../../App.css";
+
+.wrapper {
+  background-color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contentWrapper {
+  margin-top: var(--headerHeight);
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: start;
+}
+
+.title {
+  font-size: var(--largeSize);
+  font-weight: var(--titleWeight);
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+}
+.subtitle {
+  font-size: var(--largeSize);
+  font-weight: var(--titleWeight);
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+}
+.subsubtitle {
+  font-size: var(--largeSize);
+  font-weight: var(--titleWeight);
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+  color: var(--secondery);
+}
+.bigTitle {
+  position: relative;
+  padding-bottom: var(--intervalHeigt);
+  align-self: flex-start; /* прижимаем заголовок влево */
+  text-align: start;
+}
+
+.bigTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--primary);
+}
+.btn {
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+}
+@media (max-width: 600px) {
+  .contentWrapper {
+    width: 95%;
+  }
+}

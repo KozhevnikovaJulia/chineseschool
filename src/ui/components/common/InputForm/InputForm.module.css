@@ -1,0 +1,60 @@
+@import "../../../../App.css";
+
+.input {
+  background-color: var(--text);
+  height: var(--btnHeight);
+  border: 1px solid;
+  border-color: var(--border);
+  color: var(--primary);
+  border-radius: var(--radiusSmall);
+  font-size: var(--sizeStandart);
+  line-height: 100%;
+  cursor: pointer;
+  justify-content: center;
+  text-align: start;
+  text-indent: 35px;
+}
+.input:focus {
+  height: var(--btnHeight);
+  outline: 0;
+  border-color: var(--outlineHover);
+}
+
+.input::placeholder {
+  height: var(--btnHeight);
+  color: var(--secondery);
+  font-size: 14px;
+}
+
+.faIcon {
+  width: 20px;
+  height: 20px;
+  color: var(--primary);
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.formError {
+  position: absolute;
+  top: calc(var(--btnHeight) + 5px);
+  left: 37%;
+  color: red;
+}
+.inputError {
+  height: var(--btnHeight);
+  background-color: var(--text);
+  border: 1px solid;
+  text-indent: 35px;
+  border-color: red;
+}
+.inputError::placeholder {
+  height: var(--btnHeight);
+  color: var(--secondery);
+  font-size: 14px;
+}
+.inputError:focus {
+  height: var(--btnHeight);
+  outline: 0;
+  border-color: var(--outlineHover);
+}

@@ -1,0 +1,97 @@
+@import "../../../App.css";
+
+.bar {
+  background-color: var(--primary);
+  width: 100%;
+  height: var(--headerHeight);
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  z-index: 1002;
+}
+
+.barContent {
+  width: 95%;
+  display: flex;
+  justify-content: center;
+}
+.logoBlock {
+  color: var(--text);
+  position: fixed;
+  left: 2%;
+  top: 20px;
+  width: 220px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.logo {
+  width: 60px;
+  height: 60px;
+}
+.phone {
+  display: flex;
+  flex-direction: column;
+}
+.name {
+  font-family: "Great Vibes", cursive;
+  font-size: var(--titleSize);
+}
+
+.btns {
+  width: 250px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.faIcon {
+  color: var(--text);
+  cursor: pointer;
+}
+
+.disabled {
+  color: var(--disabled);
+}
+.btnContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: var(--standart);
+}
+.tabs {
+  width: 670px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.tab {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  color: var(--text);
+}
+.tabNotActive {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  text-decoration: none;
+  color: var(--text);
+}
+
+@media (max-width: 1200px) {
+  .tabs {
+    width: 600px;
+  }
+  .barContent {
+    justify-content: end;
+  }
+}
+@media (max-width: 1000px) {
+  .tabs {
+    width: 500px;
+  }
+}

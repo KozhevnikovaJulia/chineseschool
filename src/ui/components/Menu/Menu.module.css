@@ -1,0 +1,54 @@
+@import "../../../App.css";
+
+.menuContent {
+  background-color: var(--text);
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100vw;
+  min-height: 100vh;
+  z-index: 2001;
+  color: var(--primary);
+  margin-top: var(--headerHeight);
+}
+.menu {
+  background-color: #1116;
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transition: 0.5s;
+  z-index: 2000;
+  opacity: 1;
+  pointer-events: all;
+}
+
+.icon {
+  color: var(--primary);
+  position: fixed;
+  right: 0;
+  margin: 10px;
+}
+.tabs {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  z-index: 2000;
+  margin: var(--intervalHeigt);
+  margin-top: 40px;
+}
+.tab {
+  cursor: pointer;
+  font-weight: var(--largeWeight);
+  color: var(--primary);
+  text-transform: uppercase;
+  display: flex;
+  margin: 5px;
+}
+.tab:hover {
+  color: var(--secondery);
+  text-underline-offset: 1px;
+}

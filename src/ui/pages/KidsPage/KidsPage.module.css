@@ -1,0 +1,89 @@
+@import "../../../App.css";
+
+.wrapper {
+  background-color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contentWrapper {
+  margin-top: var(--headerHeight);
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: start;
+}
+.firstBlock {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: var(--intervalHeigt);
+}
+.firstParagraph {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  font-size: var(--largeSize);
+}
+.block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.bigTitle {
+  position: relative;
+  padding-bottom: var(--intervalHeigt);
+  align-self: flex-start; /* прижимаем заголовок влево */
+  text-align: start;
+}
+
+.bigTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--primary);
+}
+.imgWrap {
+  position: relative;
+  display: inline-block;
+  margin: var(--intervalHeigt);
+}
+
+.imgWrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(92, 79, 77, 0.7);
+  pointer-events: none;
+}
+.img {
+  width: 600px;
+  height: 300px;
+  object-fit: cover;
+}
+.photo {
+  margin-top: var(--intervalHeigt);
+}
+.title {
+  font-size: var(--largeSize);
+  margin-top: var(--intervalHeigt);
+  font-weight: var(--titleWeight);
+}
+@media (max-width: 1000px) {
+  .firstBlock {
+    flex-direction: column;
+  }
+  .firstParagraph {
+    width: 100%;
+  }
+  .img {
+    width: 100%;
+  }
+}

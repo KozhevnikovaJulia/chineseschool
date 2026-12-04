@@ -1,0 +1,47 @@
+@import "../../../../App.css";
+
+.select {
+  position: relative;
+  display: block;
+}
+.select__head {
+  background-color: white;
+  height: var(--btnHeight);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.select__list {
+  position: absolute;
+  top: 104%;
+  left: 0;
+  right: 0;
+  border: 1px solid var(--border);
+  margin: 0;
+  padding: 0;
+  z-index: 1000;
+  background-color: white;
+  width: 100%;
+}
+.select__list .select__item {
+  list-style-type: none;
+  width: 100%;
+  list-style-type: none;
+  margin: 0;
+  padding: 5px 8px;
+}
+.select__item:hover {
+  width: calc(100% - 16px);
+  background-color: var(--text);
+}
+.disabled {
+  box-shadow: none;
+  pointer-events: none;
+}
+.icon {
+  color: var(--primary);
+  position: absolute;
+  right: 0;
+}

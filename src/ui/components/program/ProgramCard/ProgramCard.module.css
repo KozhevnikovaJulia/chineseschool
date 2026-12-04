@@ -1,0 +1,29 @@
+@import "../../../../App.css";
+
+.wrapper {
+  width: 300px;
+  background-color: var(--secondery);
+  padding: var(--intervalHeigt);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.info {
+  color: var(--primary);
+}
+.title {
+  font-size: var(--largeSize);
+  margin-top: var(--intervalHeigt);
+  margin-bottom: var(--intervalHeigt);
+  font-weight: var(--titleWeight);
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    margin-bottom: var(--intervalHeigt);
+    width: 100%;
+  }
+}
