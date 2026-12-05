@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/chineseschool/static/css/main.d6266857.css",
+    "main.js": "/chineseschool/static/js/main.be50870a.js",
+    "static/media/teacher2.jpg": "/chineseschool/static/media/teacher2.5ce45ac928f8c0e21ab6.jpg",
+    "static/media/teacher1.jpg": "/chineseschool/static/media/teacher1.15cf0f1b85c3db1fb299.jpg",
+    "static/media/teacher3.jpg": "/chineseschool/static/media/teacher3.b70fe8ef1f94c009133a.jpg",
+    "static/media/img3.jpg": "/chineseschool/static/media/img3.d8f7a099893a9c91ce14.jpg",
+    "static/media/img2.jpg": "/chineseschool/static/media/img2.c1c28263cbf48fd05609.jpg",
+    "static/media/picKids.jpg": "/chineseschool/static/media/picKids.d737cbb3e7a98f765eb7.jpg",
+    "static/media/picCom.jpg": "/chineseschool/static/media/picCom.3c1ed1b85a42c7bfcabc.jpg",
+    "static/media/img4.jpg": "/chineseschool/static/media/img4.cb079987182fedc42425.jpg",
+    "static/media/picAd.jpg": "/chineseschool/static/media/picAd.575d83fe36c272832760.jpg",
+    "static/media/_r_1000_1000.jpg": "/chineseschool/static/media/91d67853a567ef5a806550e3cb4ca103_r_1000_1000.8973176a8427b5551f2c.jpg",
+    "static/media/439.jpg": "/chineseschool/static/media/439.6f4dbc812bc1f01f71f0.jpg",
+    "static/media/cc389c2e-e73d-483f-b60c-3e3bde5ee53d.jpg": "/chineseschool/static/media/cc389c2e-e73d-483f-b60c-3e3bde5ee53d.f91f7bdd5f5395435211.jpg",
+    "static/media/pic6.webp": "/chineseschool/static/media/pic6.f0cb8c0abecdb178c918.webp",
+    "static/media/pic2.webp": "/chineseschool/static/media/pic2.db07cba0a77ea8a6c1a9.webp",
+    "static/media/kitay-1.jpg": "/chineseschool/static/media/kitay-1.b6269b30f3d7d227a2d7.jpg",
+    "static/media/pic1.jpg": "/chineseschool/static/media/pic1.3b40b938f7c7bbbe55f9.jpg",
+    "static/media/sakura-yaponiya.jpg": "/chineseschool/static/media/sakura-yaponiya.7fb60b183bd344be9410.jpg",
+    "static/media/pic3.webp": "/chineseschool/static/media/pic3.afd914370a07eb5112f5.webp",
+    "static/media/img1.png": "/chineseschool/static/media/img1.7bb72c8d897e33f926c3.png",
+    "static/media/avax.news_-1024x683.jpg": "/chineseschool/static/media/avax.news_-1024x683.bad9f3f93f6f642f0f25.jpg",
+    "static/media/pic5.jpg": "/chineseschool/static/media/pic5.0071035a0fa67465f61f.jpg",
+    "static/media/pic4.jpg": "/chineseschool/static/media/pic4.40ed5db7270adaceb666.jpg",
+    "static/media/dragon_moloko.png": "/chineseschool/static/media/dragon_moloko.cacb06458c0a28270890.png",
+    "index.html": "/chineseschool/index.html",
+    "main.d6266857.css.map": "/chineseschool/static/css/main.d6266857.css.map",
+    "main.be50870a.js.map": "/chineseschool/static/js/main.be50870a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6266857.css",
+    "static/js/main.be50870a.js"
+  ]
+}
